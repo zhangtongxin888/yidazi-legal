@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>衣搭子 · 隐私政策</title>
+  <style>
+    :root { --primary:#396476; --bg:#F9F9F9; --card:#FFFFFF; --text:#1A1C1C; --sub:#41484C; --line:#E3E8EB; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+           background:var(--bg); color:var(--text); line-height:1.8; -webkit-font-smoothing:antialiased; }
+    .wrap { max-width:720px; margin:0 auto; padding:40px 22px 64px; }
+    h1 { font-size:26px; margin-bottom:4px; }
+    .upd { color:var(--sub); font-size:14px; margin-bottom:8px; }
+    h2 { font-size:19px; color:var(--primary); margin:28px 0 8px; }
+    p, li { color:var(--sub); font-size:15px; }
+    ul { padding-left:22px; margin:6px 0; }
+    li { margin:5px 0; }
+    a { color:var(--primary); }
+    .intro { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin-top:16px; }
+    table { width:100%; border-collapse:collapse; margin-top:8px; font-size:14px; }
+    th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; color:var(--sub); vertical-align:top; }
+    th { background:#EEF3F5; color:var(--text); }
+    footer { text-align:center; color:#9AA4A9; font-size:13px; margin-top:40px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>衣搭子 隐私政策</h1>
+    <p class="upd">生效日期：2026 年 6 月 5 日　|　更新日期：2026 年 6 月 7 日</p>
+    <div class="intro">
+      <p>衣搭子（以下简称"我们"或"本应用"）非常重视你的隐私。本政策说明我们收集哪些信息、如何使用、与谁共享，以及你如何管理和删除你的数据。使用本应用即表示你已阅读并同意本政策。</p>
+    </div>
+
+    <h2>一、我们收集的信息及用途</h2>
+    <table>
+      <tr><th>信息类型</th><th>收集方式</th><th>用途</th></tr>
+      <tr><td>正脸照片</td><td>你主动拍摄/上传</td><td>用于 AI 个人色彩与风格诊断，分析肤色冷暖、明度及五官特征</td></tr>
+      <tr><td>全身照片</td><td>你主动拍摄/上传</td><td>用于 AI 试穿，生成穿搭上身效果</td></tr>
+      <tr><td>衣物照片</td><td>你主动拍摄/导入</td><td>用于建立你的数字衣橱、AI 识别品类与颜色</td></tr>
+      <tr><td>位置信息</td><td>系统定位授权（仅使用期间）</td><td>获取当地天气，用于穿搭推荐；不用于其他目的</td></tr>
+      <tr><td>手机号</td><td>你登录时填写</td><td>用于账号登录与跨设备同步</td></tr>
+      <tr><td>购买记录</td><td>通过 Apple 内购</td><td>用于开通和校验订阅会员权益</td></tr>
+      <tr><td>设备与日志信息</td><td>自动收集</td><td>用于服务稳定性、故障排查与防滥用</td></tr>
+    </table>
+    <p style="margin-top:8px;">我们仅收集为提供上述功能所必需的信息。诊断、试穿等功能均由你主动发起。</p>
+
+    <h2>二、人脸与照片信息的特别说明</h2>
+    <ul>
+      <li><strong>我们不进行人脸识别，不会创建、提取或存储任何人脸识别特征（faceprint）或其他生物识别标识符</strong>，也不会将你的脸用于身份验证或人物比对。你的正脸照仅用于一次性分析肤色冷暖、明度、清透度，以及五官量感等"客观外观特征"，据此为你计算个人色彩季型与穿搭风格档案。</li>
+      <li><strong>正脸照仅在本次分析期间于设备内存中临时处理；分析完成或离开结果页后立即清除，不会写入设备存储，也不会上传或保存到我们的服务器。</strong>我们只保存分析得出的数值结果与风格档案（不含照片本身）。</li>
+      <li>为完成视觉分析，照片会通过加密连接发送至火山引擎（豆包视觉模型）做一次性特征提取，<strong>仅用于本次推理，不用于模型训练，处理后不被长期留存</strong>。</li>
+      <li>用于 AI 试穿的全身照同样仅用于生成你发起的试穿效果；如产生云端临时缓存，将在 24 小时内自动删除，你也可在应用内随时删除。</li>
+      <li>我们不会将你的照片用于广告，也不会公开展示。</li>
+      <li>你可在应用内删除诊断记录，或通过「设置 → 注销账号」永久删除账号及全部关联数据。</li>
+    </ul>
+
+    <h2>三、信息的共享与第三方</h2>
+    <p>我们不出售你的个人信息。为实现核心功能，我们会在必要范围内与以下服务商共享数据，且要求其提供同等的保护：</p>
+    <ul>
+      <li><strong>火山引擎（豆包视觉模型）</strong>：将你上传的照片用于 AI 特征提取与诊断/试穿，处理后不长期留存于该服务。</li>
+      <li><strong>腾讯云 CloudBase</strong>：提供后端、数据库与文件存储服务，承载你的账号与衣橱数据。</li>
+      <li><strong>Apple</strong>：处理内购支付。</li>
+      <li><strong>RevenueCat</strong>：管理订阅状态与凭证校验。</li>
+    </ul>
+
+    <h2>四、信息的存储与保留</h2>
+    <p>你的数据存储于中国境内的云服务器。我们在为你提供服务所必需的期间内保留你的信息；你删除内容或注销账号后，相应数据将被删除或匿名化处理。</p>
+
+    <h2>五、你的权利</h2>
+    <ul>
+      <li><strong>查看与管理</strong>：可在应用内查看、编辑、删除你的衣物与诊断记录。</li>
+      <li><strong>撤回授权</strong>：可在 iPhone「设置 → 隐私与安全性」中关闭相机、相册、定位授权。</li>
+      <li><strong>注销账号</strong>：可在应用内「设置 → 注销账号」永久删除账号及关联的全部云端数据。</li>
+      <li><strong>管理订阅</strong>：可在「设置 → Apple ID → 订阅」中管理或取消。</li>
+    </ul>
+
+    <h2>六、未成年人</h2>
+    <p>本应用不面向 14 周岁以下儿童。若你是未成年人，请在监护人同意并指导下使用。</p>
+
+    <h2>七、政策更新</h2>
+    <p>我们可能适时更新本政策。重大变更将在应用内或本页面公示。</p>
+
+    <h2>八、联系我们</h2>
+    <p>如对本政策或你的数据有任何疑问，请联系：<a href="mailto:hello@yidazi.app">hello@yidazi.app</a></p>
+
+    <footer>© 2026 衣搭子 · Yidazi</footer>
+  </div>
+</body>
+</html>
